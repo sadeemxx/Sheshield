@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/horizontal_padding">
+
+    <FrameLayout
+        android:id="@+id/icon_wrapper"
+        android:layout_width="@dimen/icon_size"
+        android:layout_height="@dimen/icon_size"
+        android:layout_marginTop="@dimen/top_margin"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="6dp"
+        android:background="@drawable/circle_purple_bg">
+
+        <ImageView
+            android:id="@+id/onb_icon"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_shield_white"/>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/onb_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Heading"
+        android:textSize="@dimen/heading_size"
+        android:fontFamily="@font/montserrat_medium"
+        app:layout_constraintTop_toBottomOf="@id/icon_wrapper"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/onb_subtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Subtitle text here"
+        android:textSize="@dimen/body_size"
+        android:fontFamily="@font/montserrat_light"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintTop_toBottomOf="@id/onb_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:gravity="center"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

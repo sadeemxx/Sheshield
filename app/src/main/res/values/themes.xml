@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Normal app theme -->
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.MyApp.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowAnimationStyle">@style/SplashScreenAnimation</item>
+    </style>
+
+    <!-- Animation for fade-in -->
+    <style name="SplashScreenAnimation">
+        <item name="android:windowEnterAnimation">@anim/fade_in</item>
+    </style>
+
+</resources>
